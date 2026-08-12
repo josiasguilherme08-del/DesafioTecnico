@@ -1,10 +1,16 @@
+'use client';
+
+import CadastroConcluido from "./CadastroConcluido/CadastroConcluido";
+
 export default function FichalmovelComercial(){
 
 return(
 
+
+
     
     <div>
-
+      
    
         <h1> Cadastro de Imóvel Comercial </h1> <br />
 
